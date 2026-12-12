@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "한국 지도 좌표",
+  "version": "1.0.0",
+  "description": "Google 지도와 Google 어스 웹의 지점 및 지도 중심 좌표를 WGS 84 십진도와 도분초로 복사합니다.",
+  "permissions": [
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "한국 지도 좌표"
+  }
+}

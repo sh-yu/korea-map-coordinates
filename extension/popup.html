@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>한국 지도 좌표</title><link rel="stylesheet" href="popup.css"></head>
+<body><main><header><h1>지도 좌표</h1><span>WGS 84</span></header>
+<p id="message" role="status"></p>
+<section id="result" hidden><label for="source">좌표 기준</label><select id="source"></select>
+<div class="row"><div><small>십진도 · DD</small><output id="dd"></output></div><button data-copy="dd" aria-label="십진도 복사">복사</button></div>
+<div class="row"><div><small>도분초 · DMS</small><output id="dms"></output></div><button data-copy="dms" aria-label="도분초 복사">복사</button></div></section>
+<details id="manual"><summary>지도 링크 직접 입력</summary><form><label for="link">Google 지도 또는 어스 웹의 전체 주소</label><input id="link" type="url" placeholder="https://…" required><button>좌표 읽기</button></form></details>
+<details><summary>어스 장소표시 KML 열기</summary><label for="kml">Google 어스에서 내보낸 .kml 파일</label><input type="file" id="kml" accept=".kml"></details>
+<p id="feedback" role="status"></p></main><script type="module" src="popup.mjs"></script></body></html>
